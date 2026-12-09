@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal</title>
+</head>
+
+<body style="margin:0; font-family:Arial; background-color:#eef3f8; color:#26354a;">
+
+    <header style="background-color:#172d50; color:white; text-align:center; padding:30px;">
+        <h1 style="color:#55d6be;">STUDENT REGISTRATION</h1>
+        <p>Register yourself for the academic year 2026-2027</p>
+    </header>
+
+    <main style="width:85%; max-width:850px; margin:30px auto;">
+
+        <section style="background-color:white; padding:30px; border-radius:15px;">
+
+            <h2 style="text-align:center; color:#087fce;">Registration Form</h2>
+
+            <p style="text-align:center; color:gray;">
+                Please enter your correct personal and academic details.
+            </p>
+
+            <form action="#" method="get">
+
+                <fieldset style="border:1px solid #b8c9dc; border-radius:10px; padding:20px; margin-bottom:20px;">
+
+                    <legend style="color:#087fce; font-weight:bold;">
+                        Personal Information
+                    </legend>
+
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name"
+                           minlength="3" maxlength="40" required
+                           style="width:95%; padding:12px; margin:10px 0 18px; border:1px solid #b8c9dc; border-radius:6px;">
+                    <br>
+
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email"
+                           placeholder="example@gmail.com" required
+                           style="width:95%; padding:12px; margin:10px 0 18px; border:1px solid #b8c9dc; border-radius:6px;">
+                    <br>
+
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password"
+                           minlength="8" placeholder="Minimum 8 characters"
+                           required
+                           style="width:95%; padding:12px; margin:10px 0 18px; border:1px solid #b8c9dc; border-radius:6px;">
+                    <br>
+
+                    <label for="phone">Mobile Number:</label><br>
+                    <input type="tel" id="phone" name="phone"
+                           pattern="[0-9]{10}" placeholder="Enter 10 digit number"
+                           required
+                           style="width:95%; padding:12px; margin:10px 0 18px; border:1px solid #b8c9dc; border-radius:6px;">
+                    <br>
+
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob"
+                           style="padding:10px; margin:10px 0 18px;">
+                    <br>
+
+                    <label>Gender:</label><br><br>
+
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+
+                    <br><br>
+
+                    <label for="photo">Upload Profile Photo:</label><br>
+                    <input type="file" id="photo" name="photo" accept="image/*"
+                           style="margin:12px 0;">
+                    <br>
+
+                </fieldset>
+
+
+                <fieldset style="border:1px solid #b8c9dc; border-radius:10px; padding:20px; margin-bottom:20px;">
+
+                    <legend style="color:#087fce; font-weight:bold;">
+                        Academic Information
+                    </legend>
+
+                    <label for="roll">Roll Number:</label><br>
+                    <input type="text" id="roll" name="roll"
+                           placeholder="Enter roll number" required
+                           style="width:95%; padding:12px; margin:10px 0 18px; border:1px solid #b8c9dc; border-radius:6px;">
+                    <br>
+
+                    <label for="branch">Select Branch:</label><br>
+                    <select id="branch" name="branch" required
+                            style="width:98%; padding:12px; margin:10px 0 18px; border:1px solid #b8c9dc; border-radius:6px;">
+
+                        <option value="">Choose your branch</option>
+                        <option value="CSE">Computer Science</option>
+                        <option value="AIDS">AI & Data Science</option>
+                        <option value="IT">Information Technology</option>
+                        <option value="ECE">Electronics</option>
+                        <option value="EEE">Electrical</option>
+
+                    </select>
+                    <br>
+
+                    <label for="year">Current Year:</label><br>
+                    <select id="year" name="year"
+                            style="width:98%; padding:12px; margin:10px 0 18px; border:1px solid #b8c9dc; border-radius:6px;">
+
+                        <option value="">Select Year</option>
+                        <option value="1">First Year</option>
+                        <option value="2">Second Year</option>
+                        <option value="3">Third Year</option>
+                        <option value="4">Fourth Year</option>
+
+                    </select>
+                    <br>
+
+                    <label for="cgpa">Current CGPA:</label><br>
+                    <input type="number" id="cgpa" name="cgpa"
+                           min="0" max="10" step="0.01"
+                           placeholder="Example: 8.50"
+                           style="width:95%; padding:12px; margin:10px 0 18px; border:1px solid #b8c9dc; border-radius:6px;">
+                    <br>
+
+                    <label>Technical Skills:</label><br><br>
+
+                    <input type="checkbox" id="html" name="skills" value="HTML">
+                    <label for="html">HTML</label>
+
+                    <input type="checkbox" id="css" name="skills" value="CSS">
+                    <label for="css">CSS</label>
+
+                    <input type="checkbox" id="java" name="skills" value="Java">
+                    <label for="java">Java</label>
+
+                    <input type="checkbox" id="python" name="skills" value="Python">
+                    <label for="python">Python</label>
+
+                    <br><br>
+
+                    <label for="message">Address:</label><br>
+                    <textarea id="message" name="address"
+                              rows="4" cols="40"
+                              placeholder="Enter your complete address"
+                              style="width:95%; padding:12px; margin-top:10px; border:1px solid #b8c9dc; border-radius:6px;"></textarea>
+
+                </fieldset>
+
+
+                <fieldset style="border:1px solid #b8c9dc; border-radius:10px; padding:20px;">
+
+                    <legend style="color:#087fce; font-weight:bold;">
+                        Additional Information
+                    </legend>
+
+                    <label for="color">Favourite Color:</label><br>
+                    <input type="color" id="color" name="color">
+                    <br><br>
+
+                    <label for="rating">Rate Your Technical Skills:</label><br>
+                    <input type="range" id="rating" name="rating"
+                           min="1" max="10">
+                    <br><br>
+
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I confirm that the information is correct.</label>
+
+                </fieldset>
+
+                <div style="text-align:center; margin-top:25px;">
+
+                    <button type="submit"
+                            style="background-color:#087fce; color:white; border:none; padding:14px 28px; border-radius:7px; font-weight:bold; cursor:pointer;">
+                        Submit Registration
+                    </button>
+
+                    <button type="reset"
+                            style="background-color:#e3eaf2; color:#26354a; border:none; padding:14px 28px; border-radius:7px; font-weight:bold; cursor:pointer;">
+                        Clear Form
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer style="background-color:#172d50; color:white; text-align:center; padding:20px;">
+        <p>© 2026 Student Registration Portal</p>
+        <p>Created using HTML Forms</p>
+    </footer>
+
+</body>
+</html>

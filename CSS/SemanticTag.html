@@ -1,0 +1,508 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free Fire Gaming World</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #101014;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #181820;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            color: #ffb000;
+            font-size: 38px;
+        }
+
+        nav {
+            background-color: #ff7b00;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: black;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        .hero img {
+            width: 90%;
+            max-width: 1000px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .hero h2 {
+            color: #ffb000;
+            margin: 15px;
+            font-size: 30px;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section {
+            
+            margin: 35px 0;
+        }
+
+        section h2 {
+            color: #ffb000;
+            margin-bottom: 15px;
+        }
+
+        .game-card {
+            background-color: #20202a;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        .game-card img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        figure {
+            margin-top: 15px;
+        }
+
+        figcaption {
+            color: #cccccc;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        aside {
+            background-color: #29202a;
+            padding: 20px;
+            border-left: 5px solid #ff7b00;
+            margin: 30px 0;
+        }
+
+        article {
+            background-color: #20202a;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        article h3 {
+            color: #ffb000;
+        }
+
+        a {
+            color: #ffb000;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #777;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #ff7b00;
+        }
+
+        form {
+            background-color: #20202a;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #ff7b00;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #ffb000;
+            color: black;
+        }
+
+        footer {
+            background-color: #181820;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            color: #cccccc;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero img {
+                height: 220px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER TAG -->
+    <header>
+        <h1>FREE FIRE WORLD</h1>
+        <p>Battle in Style | Play | Survive | Win</p>
+    </header>
+
+
+    <!-- NAVIGATION TAG -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#modes">Game Modes</a>
+        <a href="#news">Latest News</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <!-- MAIN TAG -->
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="hero">
+
+            <h2>WELCOME TO FREE FIRE</h2>
+
+            <p>
+                Enter the battlefield, fight with your squad
+                and become the last survivor!
+            </p>
+
+            <figure>
+                <img
+                    src="https://freefiremobile-a.akamaihd.net/common/web_event/official2.ff.garena.all/img/20228/a6c04829b0af0bbf39380832b69afff5.jpg"
+                    alt="Free Fire official promotional banner">
+
+                <figcaption>
+                    Free Fire - Battle in Style
+                </figcaption>
+            </figure>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+
+            <h2>ABOUT FREE FIRE</h2>
+
+            <p>
+                Garena Free Fire is an online mobile Battle Royale
+                game. Players compete against other players,
+                collect equipment, survive and try to become
+                the last player or team standing.
+            </p>
+
+            <div class="game-card">
+
+                <h3>Battle Royale Experience</h3>
+
+                <figure>
+                    <img
+                        src="https://assets.games.gg/1755343337879_gallery_image_2_d7106246b2.jpeg"
+                        alt="Free Fire player parachuting onto an island">
+
+                    <figcaption>
+                        Players enter the battlefield by parachute.
+                    </figcaption>
+                </figure>
+
+                <p>
+                    Explore the battlefield, collect resources,
+                    choose your strategy and survive until the end.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- GAME MODES SECTION -->
+        <section id="modes">
+
+            <h2>POPULAR GAME MODES</h2>
+
+            <article class="game-card">
+
+                <h3>1. Battle Royale</h3>
+
+                <p>
+                    Fight against other players, collect equipment
+                    and try to be the last survivor.
+                </p>
+
+                <img
+                    src="https://gamehub.garena.com/_next/image?q=75&url=https%3A%2F%2Fdl.gamehub.ingarena.net%2Fscreenshots%2Fgarena-free-fire%2F02.webp%3Fv%3D1775899464&w=3840"
+                    alt="Free Fire Battle Royale arena">
+
+            </article>
+
+
+            <article class="game-card">
+
+                <h3>2. Clash Squad</h3>
+
+                <p>
+                    Team up with your friends and compete
+                    against another squad in team-based matches.
+                </p>
+
+                <img
+                    src="https://dl.dir.freefiremobile.com/common/OB43/CSH/abfallstorebanners/FFO_en/1000x563-3.jpg"
+                    alt="Free Fire characters and game modes">
+
+            </article>
+
+        </section>
+
+
+        <!-- CHARACTER SECTION -->
+        <section id="characters">
+
+            <h2>FREE FIRE CHARACTERS</h2>
+
+            <p>
+                Free Fire offers different characters with
+                unique abilities and combinations.
+            </p>
+
+            <figure>
+                <img
+                    src="https://dl.dir.freefiremobile.com/common/OB35/CSH/abfallstorebanners/EN/1000x563_5.jpg"
+                    alt="Free Fire character promotional artwork">
+
+                <figcaption>
+                    Explore characters and choose your play style.
+                </figcaption>
+            </figure>
+
+        </section>
+
+
+        <!-- LATEST NEWS SECTION -->
+        <section id="news">
+
+            <h2>LATEST FREE FIRE NEWS</h2>
+
+            <article>
+
+                <h3>Ben 10 Collaboration Announcement</h3>
+
+                <p>
+                    Garena announced a collaboration with Ben 10
+                    on 30 November 2026.
+                </p>
+
+                <p>
+                    <strong>Published:</strong>
+                    <time datetime="2026-11-30">30 November 2026</time>
+                </p>
+
+                <p>
+                    Read the latest announcements on the
+                    official Free Fire website.
+                </p>
+
+                <a href="https://ff.garena.com/en/"
+                   target="_blank">
+                    Visit Official Free Fire News
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- ASIDE TAG -->
+        <aside>
+
+            <h2>GAMING TIPS</h2>
+
+            <ul>
+                <li>Practice your aiming skills.</li>
+                <li>Communicate with your squad.</li>
+                <li>Choose a good landing location.</li>
+                <li>Collect useful equipment.</li>
+                <li>Play strategically.</li>
+            </ul>
+
+        </aside>
+
+
+        <!-- GAME INFORMATION SECTION -->
+        <section>
+
+            <h2>GAME INFORMATION</h2>
+
+            <table>
+
+                <tr>
+                    <th>Category</th>
+                    <th>Information</th>
+                </tr>
+
+                <tr>
+                    <td>Game Name</td>
+                    <td>Garena Free Fire</td>
+                </tr>
+
+                <tr>
+                    <td>Game Type</td>
+                    <td>Battle Royale</td>
+                </tr>
+
+                <tr>
+                    <td>Platform</td>
+                    <td>Android and iOS</td>
+                </tr>
+
+                <tr>
+                    <td>Developer / Publisher</td>
+                    <td>Garena</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+
+            <h2>JOIN OUR GAMING COMMUNITY</h2>
+
+            <form>
+
+                <label for="username">Your Name:</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Email Address:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="message">Your Message:</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Write your message">
+                </textarea>
+
+                <input type="submit" value="Submit">
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER TAG -->
+    <footer>
+
+        <h3>FREE FIRE WORLD</h3>
+
+        <p>
+            Created for HTML learning and practice.
+        </p>
+
+        <p>
+            This is an unofficial fan-made learning website.
+        </p>
+
+        <p>
+            © 2026 Free Fire Learning Project
+        </p>
+
+        <address>
+            Website:
+            <a href="https://ff.garena.com/en/"
+               target="_blank">
+                Official Free Fire
+            </a>
+        </address>
+
+    </footer>
+
+</body>
+</html>
